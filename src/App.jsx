@@ -21,7 +21,7 @@ import {
   storyCards,
 } from "./siteData";
 
-const REGISTRATION_DEADLINE = "2026-11-15T00:00:00-05:00";
+const REGISTRATION_DEADLINE = "2027-11-15T00:00:00-05:00";
 
 function getCountdownParts() {
   const difference = new Date(REGISTRATION_DEADLINE).getTime() - Date.now();
@@ -390,7 +390,7 @@ function HomePage({ countdown }) {
     <>
       <section className="hero-section">
         <div className="hero-copy">
-          <p className="hero-kicker">November 30 - December 7, 2026 departure</p>
+          <p className="hero-kicker">November 30 - December 7, 2027 departure</p>
           <h1>Visit South Korea with RITA</h1>
           <p className="hero-summary">
             Hosted by New York-based Restoration Institute of Trichology
@@ -412,7 +412,7 @@ function HomePage({ countdown }) {
                 <>
                   <strong>Registration deadline has passed</strong>
                   <p>
-                    Registration closed on November 14, 2026. Contact Dave
+                    Registration closed on November 14, 2027. Contact Dave
                     Ray directly to see what can still be arranged.
                   </p>
                 </>
@@ -421,14 +421,14 @@ function HomePage({ countdown }) {
                   <strong>{countdown.days} days left</strong>
                   <p>
                     {countdown.weeks} weeks and {countdown.hours} hours until
-                    registration closes on November 14, 2026.
+                    registration closes on November 14, 2027.
                   </p>
                 </>
               )}
             </div>
             <div className="hero-note-card">
               <p>Hosted departure</p>
-              <strong>Nov 30 - Dec 7, 2026</strong>
+              <strong>Nov 30 - Dec 7, 2027</strong>
               <span>Seoul, Incheon, and Daejeon</span>
             </div>
           </div>
@@ -668,7 +668,7 @@ function ContactPage() {
         <SectionHeading
           eyebrow="Pricing"
           title="Choose the experience that fits you"
-          description="Confirm whether you want the $1,095 hosted travel package with double occupancy or the $2,850 Travel + Trichology package, which already includes the travel package plus the course. Partial payments and payment plans are possible, but all balances must be completed by November 14, 2026."
+          description="Confirm whether you want the $1,095 hosted travel package with double occupancy or the $2,850 Travel + Trichology package, which already includes the travel package plus the course. Partial payments and payment plans are possible, but all balances must be completed by November 14, 2027."
         />
         <div className="pricing-grid">
           {pricing.map((item) => (
@@ -695,7 +695,7 @@ function ContactPage() {
             </p>
             <p className="payment-plan-note">
               Partial payments and payment plans are possible, but the balance
-              must be fully paid by November 14, 2026.
+              must be fully paid by November 14, 2027.
             </p>
           </div>
           <ol>
@@ -747,7 +747,7 @@ function ContactPage() {
             <h3>Start with the option that fits you</h3>
             <ul>
               <li>Request a digital brochure</li>
-              <li>Hold my seat for Nov 30 - Dec 7, 2026</li>
+              <li>Hold my seat for Nov 30 - Dec 7, 2027</li>
               <li>Send me the course details</li>
             </ul>
             <div className="contact-actions">

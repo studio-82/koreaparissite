@@ -62,7 +62,7 @@ export const heroImages = [
 ];
 
 export const packageFacts = [
-  { label: "Dates", value: "Nov 30 - Dec 7, 2026" },
+  { label: "Dates", value: "Nov 30 - Dec 7, 2027" },
   { label: "Duration", value: "7 days / 6 nights" },
   { label: "Route", value: "Seoul - Incheon - Daejeon" },
   { label: "Stay", value: "5-star hotel accommodation" },
@@ -436,12 +436,12 @@ export const faqItems = [
   {
     question: "How do travelers pay?",
     answer:
-      "Guests should confirm availability first and then pay Dave Ray through PayPal, Cash App, or Zelle before emailing proof of payment. Partial payments and payment plans are possible, but all balances must be fully paid by November 14, 2026.",
+      "Guests should confirm availability first and then pay Dave Ray through PayPal, Cash App, or Zelle before emailing proof of payment. Partial payments and payment plans are possible, but all balances must be fully paid by November 14, 2027.",
   },
   {
     question: "Are partial payments or payment plans allowed?",
     answer:
-      "Yes. Partial payments and payment plans are possible, but the full balance for your package must be completed by November 14, 2026.",
+      "Yes. Partial payments and payment plans are possible, but the full balance for your package must be completed by November 14, 2027.",
   },
   {
     question: "Who is this experience for?",
