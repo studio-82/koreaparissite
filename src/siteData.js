@@ -288,8 +288,8 @@ export const coursePartner = {
 export const pricing = [
   {
     title: "Travel package",
-    price: "$950",
-    note: "per person",
+    price: "$1,095",
+    note: "per person, double occupancy",
     features: [
       "7 days / 6 nights in Seoul, Incheon, and Daejeon",
       "Hotel accommodation included",
@@ -300,7 +300,7 @@ export const pricing = [
   },
   {
     title: "Travel + Trichology package",
-    price: "$2,500",
+    price: "$2,850",
     note: "per person",
     features: [
       "Includes the full 7 days / 6 nights travel package",
@@ -424,14 +424,14 @@ export const motionProof = [
 
 export const faqItems = [
   {
-    question: "What is included in the $950 travel package?",
+    question: "What is included in the $1,095 travel package?",
     answer:
       "Your travel package includes hotel accommodation, meals at the hotel, transportation, a tour guide, and a photographer. Airfare is specifically excluded.",
   },
   {
-    question: "Is the $2,500 Trichology package separate from the trip cost?",
+    question: "Is the $2,850 Trichology package separate from the trip cost?",
     answer:
-      "No. The $2,500 Travel + Trichology package already includes the full $950 travel package, then adds the course, campus access, and educational portions on top of that.",
+      "No. The $2,850 Travel + Trichology package already includes the full $1,095 travel package, then adds the course, campus access, and educational portions on top of that.",
   },
   {
     question: "How do travelers pay?",
@@ -508,11 +508,11 @@ export const paymentOptions = [
   {
     platform: "PayPal",
     title: "Pay Dave Ray on PayPal",
-    subtitle: "Friends & Family payment",
-    note: "Open PayPal, enter this email, then send your payment as Friends & Family. Include your full name and package in the message.",
-    url: "https://www.paypal.com/myaccount/transfer/homepage",
-    paymentAddress: "daveabray910@gmail.com",
-    paymentType: "Friends & Family",
+    subtitle: "Dave Ray's PayPal.me link",
+    note: "Open Dave Ray's PayPal.me link, enter your amount, and include your full name and package in the message.",
+    url: "https://www.paypal.me/DaveRay910",
+    paymentAddress: "paypal.me/DaveRay910",
+    paymentType: "PayPal.me payment link",
   },
   {
     platform: "Zelle",

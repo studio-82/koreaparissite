@@ -248,7 +248,7 @@ function ContactShowcase() {
         <p>Contact</p>
         <h3>Ray of Sunshine Travel Group</h3>
         <span>
-          Reach Dave Ray directly to confirm space, request the brochure, or
+          Reach Dave Ray directly to confirm space, request a digital brochure, or
           ask which package fits you before sending payment.
         </span>
         <a href={`mailto:${contactDetails.email}`}>{contactDetails.email}</a>
@@ -309,8 +309,8 @@ function StickyBar() {
   return (
     <div className="sticky-mobile-cta">
       <Link to="/contact">Reserve Your Spot</Link>
-      <a href={`mailto:${contactDetails.email}?subject=South%20Korea%20Package%20Inquiry`}>
-        Request Brochure
+      <a href={`mailto:${contactDetails.email}?subject=Request%20a%20Digital%20South%20Korea%20Brochure`}>
+        Request Digital Brochure
       </a>
     </div>
   );
@@ -488,7 +488,7 @@ function HomePage({ countdown }) {
         <SectionHeading
           eyebrow="Packages"
           title="Choose the travel package or the full Travel + Trichology package"
-          description="You can join for the hosted travel experience at $950, or choose the $2,500 Travel + Trichology package, which already includes the full travel package plus the course."
+          description="You can join the hosted travel experience for $1,095 per person with double occupancy, or choose the $2,850 Travel + Trichology package, which already includes the full travel package plus the course."
         />
         <div className="pricing-grid">
           {pricing.map((item) => (
@@ -660,7 +660,7 @@ function ContactPage() {
         <SectionHeading
           eyebrow="Reserve your place"
           title="Booking, payment, and contact details"
-          description="When you are ready to ask questions, request the brochure, or secure your place, this is the page to use."
+          description="When you are ready to ask questions, request a digital brochure, or secure your place, this is the page to use."
         />
       </section>
 
@@ -668,7 +668,7 @@ function ContactPage() {
         <SectionHeading
           eyebrow="Pricing"
           title="Choose the experience that fits you"
-          description="Confirm whether you want the $950 hosted travel package or the $2,500 Travel + Trichology package, which already includes the travel package plus the course. Partial payments and payment plans are possible, but all balances must be completed by November 14, 2026."
+          description="Confirm whether you want the $1,095 hosted travel package with double occupancy or the $2,850 Travel + Trichology package, which already includes the travel package plus the course. Partial payments and payment plans are possible, but all balances must be completed by November 14, 2026."
         />
         <div className="pricing-grid">
           {pricing.map((item) => (
@@ -738,7 +738,7 @@ function ContactPage() {
         <SectionHeading
           eyebrow="Contact"
           title="Ask questions or confirm your place"
-          description="Reach out directly to request the brochure, hold your seat, or confirm the package you want."
+          description="Reach out directly to request a digital brochure, hold your seat, or confirm the package you want."
         />
         <div className="contact-grid">
           <ContactShowcase />
@@ -746,13 +746,13 @@ function ContactPage() {
             <p>Quick requests</p>
             <h3>Start with the option that fits you</h3>
             <ul>
-              <li>Request the brochure</li>
+              <li>Request a digital brochure</li>
               <li>Hold my seat for Nov 30 - Dec 7, 2026</li>
               <li>Send me the course details</li>
             </ul>
             <div className="contact-actions">
-              <a href={`mailto:${contactDetails.email}?subject=Send%20Me%20The%20South%20Korea%20Brochure`}>
-                Get brochure
+              <a href={`mailto:${contactDetails.email}?subject=Request%20a%20Digital%20South%20Korea%20Brochure`}>
+                Request digital brochure
               </a>
               <a href={`mailto:${contactDetails.email}?subject=I%20Want%20Course%20Details`}>
                 Ask about course
